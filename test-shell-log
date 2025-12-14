@@ -1,0 +1,4 @@
+0	SHELL_CMD	hello
+0	SHELL_CMD	existing 123
+0	SHELL_CMD	exit
+0	SHELL_EXIT	user_requested

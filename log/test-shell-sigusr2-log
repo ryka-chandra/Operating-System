@@ -1,0 +1,5 @@
+TEST: read() START
+TEST: sender thread sending SIGUSR2 to main thread
+TEST: reached SIGUSR2 handler in thread 139840489125696
+TEST: read() RETURN n=-1 errno=4
+TEST: read() was interrupted by SIGUSR2 (EINTR)
